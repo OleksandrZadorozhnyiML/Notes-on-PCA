@@ -12,5 +12,6 @@ In practice, PCA is widely used for dimensionality reduction and visualization. 
 .
 ├── README.md
 │── gtzan_pca_plot.png
+│── large_gtzan_pca_plot.png
 └── main.pdf/   # Proofs, derivations, and scripts
 ```
